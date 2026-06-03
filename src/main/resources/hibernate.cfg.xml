@@ -1,0 +1,23 @@
+<!DOCTYPE hibernate-configuration SYSTEM "http://www.hibernate.org/dtd/hibernate-configuration-3.0.dtd">
+
+<hibernate-configuration>
+<session-factory>
+<property name="hibernate.connection.url">jdbc:oracle:thin:@localhost:1521:XE</property>
+<property name="hibernate.connection.username">system</property>
+<property name="hibernate.connection.password">aniket</property>
+<property name="hibernate.connection.driver_class">oracle.jdbc.driver.OracleDriver</property>
+<property name="hibernate.dialect">org.hibernate.dialect.Oracle10gDialect</property>
+<property name="hibernate.show_sql">true</property>
+<property name="hibernate.format_sql">true</property>
+<property name="hibernate.hbm2ddl.auto">update</property>
+<mapping class="com.hibernate.example.entities.Student" />
+<mapping class="com.hibernate.example.entities.Candidate" />
+<mapping class="com.hibernate.example.entities.Course" />
+<mapping class="com.hibernate.example.entities.Question" />
+<mapping class="com.hibernate.example.entities.Answer" />
+<mapping class="com.hibernate.example.entities.Department" />
+<mapping class="com.hibernate.example.entities.Employee" />
+<mapping class="com.hibernate.example.entities.Project" />
+<mapping class="com.hibernate.example.entities.Emp" />
+</session-factory>
+</hibernate-configuration>
